@@ -135,12 +135,6 @@ paired bootstrap. `results/experiments.csv` has one row per run (dataset, cutoff
 * **Charts** use Recharts rather than Plotly to keep the static site small.
 * Students who had already withdrawn before the cutoff day are excluded (their outcome is already known).
 
-## Before publishing
-
-1. Compile `report/main.tex` (Overleaf or `latexmk -pdf`) and copy the PDF to `site/public/report.pdf`;
-   export the slides to `site/public/slides.pdf`.
-2. In the GitHub repository settings, set **Pages → Source: GitHub Actions**.
-
 ## Data and credits
 
 * **OULAD** — Kuzilek, Hlosta & Zdrahal (2017), *Scientific Data* 4:170171. CC BY 4.0.
