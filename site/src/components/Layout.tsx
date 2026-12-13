@@ -10,7 +10,7 @@ const LINKS = [
   ["/about", "About"],
 ] as const;
 
-export const REPO_URL = "https://github.com/your-username/adaptive-instruction-profiles";
+export const REPO_URL = "https://github.com/Shahir-Abdullah/adaptive-instruction-profiles";
 
 function ThemeToggle() {
   const [dark, setDark] = useState(document.documentElement.classList.contains("dark"));
