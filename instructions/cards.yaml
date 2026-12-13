@@ -1,0 +1,141 @@
+# Instruction library for Layer 3.
+# Each card is tagged with the needs it serves; the scoring rule (rules.yaml) and the
+# card x profile relevance table (relevance.csv) decide which cards a student gets.
+# `principle` names the teaching principle the card is based on (cited in the report).
+# {skill_group} is replaced by the skill group chosen for the assignment.
+
+- id: c01
+  title: Add a worked example before each exercise
+  detail: Show one fully solved problem, step by step, before students try a similar one.
+  principle: Worked examples (Sweller & Cooper, 1985)
+  needs: [worked_example]
+- id: c02
+  title: Use faded worked examples
+  detail: Give partly solved problems where students complete the last steps, removing more steps each time.
+  principle: Fading / scaffolding (Renkl & Atkinson, 2003)
+  needs: [worked_example, scaffolding]
+- id: c03
+  title: Split the assignment into weekly checkpoints
+  detail: Break the task into 2-3 small deliverables with their own dates so progress is visible early.
+  principle: Scaffolding and goal setting (Wood, Bruner & Ross, 1976)
+  needs: [checkpoint, time_management]
+- id: c04
+  title: Send a reminder 3 days before the deadline
+  detail: A short, specific message with the due date and the first step to take.
+  principle: Prompts and implementation intentions (Gollwitzer, 1999)
+  needs: [reminder, time_management]
+- id: c05
+  title: Offer an extension task
+  detail: An optional harder problem or mini-project for students who finish early.
+  principle: Desirable difficulties (Bjork, 1994)
+  needs: [extension]
+- id: c06
+  title: Form a peer study group
+  detail: Groups of 3-4 meet weekly with a short agenda and one shared problem.
+  principle: Peer learning (Topping, 2005)
+  needs: [peer]
+- id: c07
+  title: Assign a short practice quiz on {skill_group}
+  detail: 5-8 low-stakes questions with instant feedback, targeted at the weak skill group.
+  principle: Retrieval practice (Roediger & Karpicke, 2006)
+  needs: [skill_practice, retrieval]
+- id: c08
+  title: Start each session with a 5-minute retrieval quiz
+  detail: Three questions on last week's topic, answered from memory before new material.
+  principle: Retrieval practice (Roediger & Karpicke, 2006)
+  needs: [retrieval]
+- id: c09
+  title: Space practice across weeks
+  detail: Revisit each topic one week and three weeks after it is first taught.
+  principle: Spaced practice (Cepeda et al., 2006)
+  needs: [spaced]
+- id: c10
+  title: Return written feedback within 3 days
+  detail: Short comments on what was done well and one concrete next step.
+  principle: Formative feedback (Hattie & Timperley, 2007)
+  needs: [feedback]
+- id: c11
+  title: Send a personal check-in message from the tutor
+  detail: A friendly, individual message asking how the course is going and offering help.
+  principle: Early alert and outreach (Arnold & Pistilli, 2012)
+  needs: [outreach, high_risk, re_engage]
+- id: c12
+  title: Schedule a one-to-one study-planning call
+  detail: 15 minutes to agree a realistic weekly plan and the next two tasks.
+  principle: Self-regulated learning support (Zimmerman, 2002)
+  needs: [individual, high_risk, time_management]
+- id: c13
+  title: Provide a step-by-step checklist for the assignment
+  detail: List the steps and what "done" looks like for each one.
+  principle: Scaffolding (Wood, Bruner & Ross, 1976)
+  needs: [scaffolding]
+- id: c14
+  title: Post a short video walkthrough of the hardest concept
+  detail: A 5-minute recording that works through the concept with one example.
+  principle: Worked examples / multimedia learning (Mayer, 2009)
+  needs: [worked_example, re_engage]
+- id: c15
+  title: Ask students to rate their confidence before and after each topic
+  detail: A one-line self-rating that helps students notice what they do not yet know.
+  principle: Metacognition (Zimmerman, 2002)
+  needs: [metacognition]
+- id: c16
+  title: Add a mastery check on {skill_group}
+  detail: Students retry a short quiz until they reach 80%, with new questions each time.
+  principle: Mastery learning (Bloom, 1984)
+  needs: [skill_practice, retrieval, mastery]
+- id: c17
+  title: Mark "must-do" and "optional" activities in the weekly plan
+  detail: Reduce overload by making the minimum path through the week explicit.
+  principle: Cognitive load (Sweller, 1988)
+  needs: [time_management, re_engage]
+- id: c18
+  title: Invite the student to a weekly forum Q&A thread
+  detail: One prompt per week; the tutor answers within a day.
+  principle: Community of inquiry (Garrison et al., 2000)
+  needs: [peer, re_engage]
+- id: c19
+  title: Pair the student with a peer mentor
+  detail: A student who completed the module checks in every two weeks.
+  principle: Peer mentoring (Topping, 2005)
+  needs: [peer, high_risk]
+- id: c20
+  title: Interleave practice problems from different topics
+  detail: Mix problem types in one set so students must choose the method.
+  principle: Interleaved practice (Rohrer & Taylor, 2007)
+  needs: [retrieval, extension]
+- id: c21
+  title: Offer an open-ended challenge problem set
+  detail: Problems with more than one valid approach and a short write-up.
+  principle: Desirable difficulties (Bjork, 1994)
+  needs: [extension]
+- id: c22
+  title: Share an annotated model answer after marking
+  detail: Show a strong answer with notes on why each part earns marks.
+  principle: Worked examples and feedback (Hattie & Timperley, 2007)
+  needs: [feedback, worked_example]
+- id: c23
+  title: Suggest a fixed weekly study slot
+  detail: A study-plan template with two fixed slots a week for this module.
+  principle: Self-regulated learning (Zimmerman, 2002)
+  needs: [time_management]
+- id: c24
+  title: Run a short diagnostic on {skill_group} prerequisites
+  detail: Five questions that show which earlier skills need a refresher.
+  principle: Formative assessment (Black & Wiliam, 1998)
+  needs: [skill_practice, diagnostic]
+- id: c25
+  title: Point the student to support services
+  detail: Study-skills, disability and wellbeing support, with a direct link.
+  principle: Early alert and outreach (Arnold & Pistilli, 2012)
+  needs: [outreach, high_risk]
+- id: c26
+  title: Ask the student to lead a peer explanation session
+  detail: Explaining a solution to others deepens understanding for the explainer.
+  principle: Learning by teaching (Fiorella & Mayer, 2013)
+  needs: [extension, peer]
+- id: c27
+  title: Give an early low-stakes practice assignment with feedback
+  detail: An ungraded mini-task before the real one, marked quickly.
+  principle: Formative feedback (Shute, 2008)
+  needs: [feedback, scaffolding, high_risk]

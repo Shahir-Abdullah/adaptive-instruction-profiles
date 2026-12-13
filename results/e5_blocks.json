@@ -1,0 +1,96 @@
+{
+  "method": "spectral_bicluster",
+  "k": 4,
+  "n_students": 872,
+  "n_skills": 76,
+  "overall_accuracy": 0.721943188320485,
+  "skill_group_names": [
+    "Finding Percents, Circle Graph +1 more",
+    "Equation Solving Two or Fewer Steps, Pythagorean Theorem +59 more",
+    "Addition and Subtraction Fractions, Multiplication Fractions +2 more",
+    "Conversion of Fraction Decimals Percents, Addition and Subtraction Integers +6 more"
+  ],
+  "student_group_sizes": [
+    110,
+    84,
+    145,
+    533
+  ],
+  "skill_group_sizes": [
+    3,
+    61,
+    4,
+    8
+  ],
+  "block_accuracy": [
+    [
+      0.5969,
+      0.6827,
+      0.5393,
+      0.6477
+    ],
+    [
+      0.6442,
+      0.6997,
+      0.6365,
+      0.7415
+    ],
+    [
+      0.3973,
+      0.6979,
+      0.765,
+      0.7951
+    ],
+    [
+      0.7246,
+      0.7237,
+      0.8299,
+      0.851
+    ]
+  ],
+  "block_residual": [
+    [
+      0.0045,
+      0.0246,
+      -0.1706,
+      -0.1039
+    ],
+    [
+      0.0213,
+      0.0111,
+      -0.104,
+      -0.0407
+    ],
+    [
+      -0.2269,
+      0.0081,
+      0.0234,
+      0.0117
+    ],
+    [
+      0.0574,
+      -0.009,
+      0.0452,
+      0.0247
+    ]
+  ],
+  "weak_skill_groups": {
+    "0": [
+      2,
+      3
+    ],
+    "1": [
+      2
+    ],
+    "2": [
+      0
+    ],
+    "3": []
+  },
+  "skill_group_accuracy": [
+    0.6463052923193132,
+    0.7119553337011856,
+    0.7638111078661151,
+    0.8055308310202659
+  ]
+}

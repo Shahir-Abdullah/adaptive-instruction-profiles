@@ -1,0 +1,29 @@
+[18:05:27] E1: choosing the number of profiles
+[18:08:20] E1: c = 3 (per week {2: 4, 4: 3, 6: 3}); Ward gap [4, 4, 4]
+[18:08:20] E2: profile stability over bootstrap refits
+[18:10:13] E2: {'fcm_ari': {2: 0.952, 4: 0.952, 6: 0.961}, 'kmeans_ari': {2: 0.822, 4: 0.88, 6: 0.967}}
+[18:10:13] E3: feature sets A-D x cutoff weeks x models on OULAD (train 2013, test 2014)
+[18:10:30]   week 2 seed 0 done
+[18:10:46]   week 2 seed 1 done
+[18:11:02]   week 2 seed 2 done
+[18:11:19]   week 2 seed 3 done
+[18:11:35]   week 2 seed 4 done
+[18:11:52]   week 4 seed 0 done
+[18:12:10]   week 4 seed 1 done
+[18:12:27]   week 4 seed 2 done
+[18:12:43]   week 4 seed 3 done
+[18:13:01]   week 4 seed 4 done
+[18:13:19]   week 6 seed 0 done
+[18:13:37]   week 6 seed 1 done
+[18:13:55]   week 6 seed 2 done
+[18:14:12]   week 6 seed 3 done
+[18:14:30]   week 6 seed 4 done
+[18:18:01] E6: fairness check on the best model
+[18:18:03] E4: replication on UCI Student Performance (5-fold stratified CV)
+[18:19:42] E4: UCI c = 4 ['Steady but late', 'Low-engagement strugglers', 'Quiet achievers', 'Engaged achievers']
+[18:19:42] E5: student x skill co-clustering on ASSISTments
+[18:21:09] E5: chose spectral_bicluster k=4
+[18:21:09] E7: recommender sanity checks
+[18:21:09] E7: distinct sets 7/7, mean Jaccard 0.09, deterministic True
+[18:21:09] Figures: profiles, projection and SOM (final week-4 model)
+[18:21:21] done in 15.9 min

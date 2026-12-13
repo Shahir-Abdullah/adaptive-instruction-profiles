@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/adaptive-instruction-profiles/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adaptive Instruction from Student Profiles</title>
+    <meta name="description" content="Fuzzy student profiles, early warning and an adjusted instruction sheet for each student. Interactive research demo on public learning-analytics datasets." />
+    <meta property="og:title" content="Adaptive Instruction from Student Profiles" />
+    <meta property="og:description" content="Fuzzy student profiles → early warning → an instruction sheet for each student. Runs in your browser." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      // Apply the saved or system theme before first paint.
+      const t = localStorage.getItem("theme");
+      if (t === "dark" || (!t && matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.classList.add("dark");
+      }
+    </script>
+  </head>
+  <body class="bg-[#f9f9f9] text-[#191919] dark:bg-[#0b0b0b] dark:text-[#efefef]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

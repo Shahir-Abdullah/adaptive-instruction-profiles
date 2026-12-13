@@ -1,0 +1,43 @@
+# Transparent scoring rule for Layer 3. A teacher can read and edit every number here.
+#
+# score(card) = sum_p membership_p * relevance[card, p] * profile_weight
+#             + risk bonus + weak-skill bonus + assignment bonuses + signal bonuses
+#
+# Each bonus is added to every card that has the listed need tag. The largest
+# contributions become the card's one-line reason.
+
+profile_weight: 1.0
+top_k: 5
+
+risk:
+  # Added to cards tagged high_risk, scaled by how far risk is above the threshold.
+  threshold: 0.5
+  bonus: 3.0
+  tags: [high_risk]
+
+weak_skill:
+  # Added to cards tagged skill_practice, scaled by the skill group's error rate
+  # relative to the average (from the ASSISTments co-clustering).
+  bonus: 2.0
+  tags: [skill_practice]
+
+assignment:
+  difficulty:
+    hard: {worked_example: 1.5, scaffolding: 1.0}
+    medium: {}
+    easy: {extension: 1.0}
+  type:
+    TMA: {checkpoint: 0.5, feedback: 0.5}
+    CMA: {retrieval: 0.75}
+    Exam: {retrieval: 1.0, spaced: 1.0}
+  due_soon:
+    days: 3
+    tags: {reminder: 1.5, checkpoint: 1.0}
+
+signals:
+  # Thresholds on the student's (or class average's) raw inputs.
+  late:          {feature: mean_days_late,    op: ">=", value: 2,    tags: {checkpoint: 1.0, reminder: 0.5}}
+  falling:       {feature: click_slope,       op: "<=", value: -0.2, tags: {re_engage: 1.0}}
+  low_activity:  {feature: active_days_week,  op: "<",  value: 2,    tags: {re_engage: 0.5, outreach: 0.5}}
+  low_score:     {feature: mean_score,        op: "<",  value: 50,   tags: {feedback: 1.0, worked_example: 0.5}}
+  outlier:       {feature: outlier,           op: ">=", value: 1,    tags: {individual: 2.0}}

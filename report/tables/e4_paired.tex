@@ -1,0 +1,58 @@
+\begin{table}[t]\centering
+\caption{Paired bootstrap differences on UCI (logistic regression, out-of-fold).}
+\label{tab:paired_uci}\footnotesize
+\begin{tabular}{rlcc}\toprule
+Week & Comparison & $\Delta$F1 [95\% CI] & $\Delta$AUC [95\% CI] \\\midrule
+-- & <bound method Series.compare of cutoff_week           0
+model            logreg
+base                  A
+compare               B
+d_f1           0.019237
+d_f1_lo       -0.016166
+d_f1_hi        0.058395
+p_f1              0.152
+d_auc           0.00143
+d_auc_lo      -0.012894
+d_auc_hi       0.015915
+p_auc              0.41
+Name: 0, dtype: object>$-$A & +0.019 [-0.016, +0.058] & +0.001 [-0.013, +0.016] \\
+-- & <bound method Series.compare of cutoff_week           0
+model            logreg
+base                  A
+compare               C
+d_f1           0.027861
+d_f1_lo       -0.008222
+d_f1_hi        0.064397
+p_f1              0.065
+d_auc         -0.007077
+d_auc_lo      -0.026129
+d_auc_hi       0.007849
+p_auc             0.794
+Name: 1, dtype: object>$-$A & +0.028 [-0.008, +0.064] & -0.007 [-0.026, +0.008] \\
+-- & <bound method Series.compare of cutoff_week           0
+model            logreg
+base                  B
+compare               C
+d_f1           0.008624
+d_f1_lo       -0.013774
+d_f1_hi        0.028877
+p_f1              0.229
+d_auc         -0.008506
+d_auc_lo      -0.018839
+d_auc_hi       0.000191
+p_auc             0.967
+Name: 2, dtype: object>$-$B & +0.009 [-0.014, +0.029] & -0.009 [-0.019, +0.000] \\
+-- & <bound method Series.compare of cutoff_week           0
+model            logreg
+base                  C
+compare               D
+d_f1          -0.027861
+d_f1_lo       -0.053848
+d_f1_hi        -0.00298
+p_f1              0.985
+d_auc         -0.011193
+d_auc_lo      -0.023811
+d_auc_hi       0.004381
+p_auc             0.922
+Name: 3, dtype: object>$-$C & \textbf{-0.028 [-0.054, -0.003]} & -0.011 [-0.024, +0.004] \\
+\bottomrule\end{tabular}\end{table}

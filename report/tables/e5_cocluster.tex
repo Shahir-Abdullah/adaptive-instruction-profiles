@@ -1,0 +1,18 @@
+\begin{table}[t]\centering
+\caption{E5: co-clustering methods on ASSISTments. Interaction = contrast after removing student and skill main effects; ARI over 20 bootstrap refits.}
+\label{tab:e5}\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrcccr}\toprule
+Method & $k$ & Contrast & Interaction & Skill ARI & Empty \\\midrule
+spectral cocluster & 3 & 0.063 & 0.024 & 0.56$\pm$0.22 & 0 \\
+spectral cocluster & 4 & 0.074 & 0.026 & 0.55$\pm$0.16 & 1 \\
+spectral cocluster & 5 & 0.085 & 0.028 & 0.38$\pm$0.12 & 1 \\
+spectral cocluster & 6 & 0.084 & 0.030 & 0.27$\pm$0.09 & 1 \\
+spectral bicluster & 3 & 0.047 & 0.032 & 0.68$\pm$0.26 & 0 \\
+spectral bicluster & 4 & 0.054 & 0.033 & 0.58$\pm$0.22 & 0 \\
+spectral bicluster & 5 & 0.059 & 0.035 & 0.34$\pm$0.10 & 0 \\
+spectral bicluster & 6 & 0.059 & 0.037 & 0.31$\pm$0.12 & 0 \\
+kmeans rows cols & 3 & 0.150 & 0.015 & 0.93$\pm$0.08 & 0 \\
+kmeans rows cols & 4 & 0.156 & 0.017 & 0.85$\pm$0.07 & 0 \\
+kmeans rows cols & 5 & 0.159 & 0.017 & 0.76$\pm$0.12 & 0 \\
+kmeans rows cols & 6 & 0.161 & 0.020 & 0.48$\pm$0.06 & 0 \\
+\bottomrule\end{tabular}\end{table}

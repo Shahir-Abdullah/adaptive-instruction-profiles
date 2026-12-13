@@ -1,0 +1,87 @@
+{
+  "top5_by_pure_profile": {
+    "Engaged achievers": [
+      "c05",
+      "c20",
+      "c21",
+      "c26",
+      "c09"
+    ],
+    "Steady but late": [
+      "c03",
+      "c04",
+      "c23",
+      "c10",
+      "c01"
+    ],
+    "Low-engagement strugglers": [
+      "c27",
+      "c01",
+      "c11",
+      "c12",
+      "c13"
+    ],
+    "Early drop-off risk": [
+      "c11",
+      "c12",
+      "c14",
+      "c17",
+      "c18"
+    ],
+    "Quiet achievers": [
+      "c05",
+      "c08",
+      "c09",
+      "c15",
+      "c18"
+    ],
+    "Active but struggling": [
+      "c10",
+      "c22",
+      "c01",
+      "c02",
+      "c07"
+    ],
+    "Middle of the pack": [
+      "c10",
+      "c22",
+      "c07",
+      "c08",
+      "c09"
+    ]
+  },
+  "mean_pairwise_jaccard": 0.0944822373393802,
+  "pairwise_jaccard": {
+    "Engaged achievers | Steady but late": 0.0,
+    "Engaged achievers | Low-engagement strugglers": 0.0,
+    "Engaged achievers | Early drop-off risk": 0.0,
+    "Engaged achievers | Quiet achievers": 0.25,
+    "Engaged achievers | Active but struggling": 0.0,
+    "Engaged achievers | Middle of the pack": 0.1111111111111111,
+    "Steady but late | Low-engagement strugglers": 0.1111111111111111,
+    "Steady but late | Early drop-off risk": 0.0,
+    "Steady but late | Quiet achievers": 0.0,
+    "Steady but late | Active but struggling": 0.25,
+    "Steady but late | Middle of the pack": 0.1111111111111111,
+    "Low-engagement strugglers | Early drop-off risk": 0.25,
+    "Low-engagement strugglers | Quiet achievers": 0.0,
+    "Low-engagement strugglers | Active but struggling": 0.1111111111111111,
+    "Low-engagement strugglers | Middle of the pack": 0.0,
+    "Early drop-off risk | Quiet achievers": 0.1111111111111111,
+    "Early drop-off risk | Active but struggling": 0.0,
+    "Early drop-off risk | Middle of the pack": 0.0,
+    "Quiet achievers | Active but struggling": 0.0,
+    "Quiet achievers | Middle of the pack": 0.25,
+    "Active but struggling | Middle of the pack": 0.42857142857142855
+  },
+  "distinct_top5_sets": 7,
+  "deterministic": true,
+  "high_risk_cards_move_up_when_risk_rises": true,
+  "high_risk_rank_shift": {
+    "c11": 17,
+    "c12": 15,
+    "c19": 17,
+    "c25": 21,
+    "c27": 3
+  }
+}

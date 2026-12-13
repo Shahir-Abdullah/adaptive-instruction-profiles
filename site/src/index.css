@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@media print {
+  body { background: white !important; color: black !important; }
+  .print-sheet { border: none !important; box-shadow: none !important; }
+}

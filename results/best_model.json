@@ -1,0 +1,16 @@
+{
+  "cutoff_week": 4,
+  "feature_set": "B",
+  "model": "random_forest",
+  "threshold": 0.42999999999999994,
+  "confusion_matrix": [
+    [
+      4962,
+      3853
+    ],
+    [
+      1615,
+      5305
+    ]
+  ]
+}

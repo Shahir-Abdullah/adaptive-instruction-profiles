@@ -1,0 +1,33 @@
+{
+  "c": 3,
+  "m": 1.5,
+  "rule": "average rank of silhouette, DB, PC, XB (FCM) and K-means silhouette at week 4, restricted to c in 3..6",
+  "per_week_choice": {
+    "2": 4,
+    "4": 3,
+    "6": 3
+  },
+  "ward_and_hdbscan": {
+    "2": {
+      "ward_gap_k": 4,
+      "hdbscan": {
+        "n_clusters": 3,
+        "noise_share": 0.309
+      }
+    },
+    "4": {
+      "ward_gap_k": 4,
+      "hdbscan": {
+        "n_clusters": 5,
+        "noise_share": 0.596
+      }
+    },
+    "6": {
+      "ward_gap_k": 4,
+      "hdbscan": {
+        "n_clusters": 4,
+        "noise_share": 0.6634
+      }
+    }
+  }
+}
