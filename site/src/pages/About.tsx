@@ -31,7 +31,7 @@ export default function About() {
           <pre className="overflow-x-auto rounded bg-black/[0.03] p-3 text-xs dark:bg-white/[0.05]">{`@misc{team11_adaptive_instruction_2027,
   title  = {Adaptive Instruction from Student Profiles: Fuzzy Profiles,
             Early Warning and Transparent Instruction Recommendation},
-  author = {Team 11},
+  author = {Shahir Abdullah sshahnoor2620025@mscse.uiu.ac.bd},
   year   = {2027},
   note   = {CSE 6023 course project},
   url    = {${REPO_URL}}
